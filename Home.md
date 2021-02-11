@@ -8,3 +8,5 @@ Welcome to the Operations wiki!
 **Procedures:**
 - [Student Dev Onboarding](https://github.com/Lunatic-Labs/Operations/wiki/Student-Dev-Onboarding)
 
+**Guides:**
+- [Google Cloud Services](https://github.com/Lunatic-Labs/Operations/blob/main/LL%20Google%20Cloud.pdf)
